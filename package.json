@@ -1,0 +1,1 @@
+{"name":"mahallu-management","version":"1.0.0","private":true,"scripts":{"start":"node --disable-warning=ExperimentalWarning server.js","check":"node --check server.js && node --check public/app.js && node --check public/locale.js"},"engines":{"node":">=22.13"},"dependencies":{"csv-parse":"^7.0.3","jsqr":"^1.4.0","qrcode":"^1.5.4","read-excel-file":"^9.3.25","web-push":"^4.0.0"}}
